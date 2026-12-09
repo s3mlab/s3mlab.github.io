@@ -486,8 +486,8 @@ nav a[aria-current='page'] {
 /* Photos */
 .split {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 48px;
   align-items: center;
 }
 
