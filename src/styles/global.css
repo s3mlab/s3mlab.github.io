@@ -520,6 +520,12 @@ footer.site a {
   color: var(--amber);
 }
 
+footer.site .disclaimer {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #b9c4b6;
+}
+
 @media (max-width: 900px) {
   .bar {
     flex-wrap: wrap;

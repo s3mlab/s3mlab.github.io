@@ -4,7 +4,8 @@ export const pi = {
   name: 'Dongwook Kim, PhD, MSW, MA, LGSW',
   initials: 'DK',
   role: 'Founder & Director',
-  title: 'Assistant Professor of Social Work, University of South Alabama',
+  title:
+    'Assistant Professor, Social Work Program, Department of Sociology, Anthropology, and Social Work, University of South Alabama',
   bio: [
     'Dongwook Kim is an Assistant Professor of Social Work at the University of South Alabama. His research focuses on stigma reduction and resilience building in social work and public health settings, particularly in relation to HIV/AIDS.',
     'His work draws on quantitative and qualitative approaches, including causal inference, ethnography, program evaluation, and computational text analysis. Before his academic career, he spent more than 13 years in community health and human service practice with global nonprofit organizations.',

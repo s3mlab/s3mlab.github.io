@@ -9,7 +9,11 @@ export const site = {
   description:
     'The Stigma Science & Social Medicine Lab (S³M Lab) studies the social and behavioral aspects of chronic illness management, centering stigma and the life course, for people living with HIV and other chronic infectious diseases.',
   pi: 'Dongwook Kim, PhD, MSW',
-  affiliation: 'University of South Alabama',
+  affiliation:
+    'Social Work Program, Department of Sociology, Anthropology, and Social Work, University of South Alabama',
+  // Shown in the footer, as advised by USA Marketing and Communications.
+  disclaimer:
+    'This is an independent website. It is not an official site of the University of South Alabama, and the views expressed here are my own.',
   email: 'dkim@southalabama.edu',
   // TODO: paste your Google Scholar profile URL (leave '' to hide the link).
   scholar: '',

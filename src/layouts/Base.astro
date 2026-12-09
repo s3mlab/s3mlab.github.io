@@ -69,9 +69,9 @@ const nav = [
 
     <footer class="site">
       <div class="container foot">
-        <p>
-          © {site.year} {site.pi} · {site.fullName} · {site.affiliation}
-        </p>
+        <p>© {site.year} {site.pi} · {site.fullName}</p>
+        <p>{site.affiliation}.</p>
+        <p class="disclaimer">{site.disclaimer}</p>
         <p>
           <a href={site.personalSite}>Personal website</a>
           {site.scholar && <span> · <a href={site.scholar}>Google Scholar</a></span>}
