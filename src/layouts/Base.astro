@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { url } from '../utils';
-import { site } from '../data/site';
+import { site, affiliation } from '../data/site';
 
 interface Props {
   title?: string;
@@ -70,7 +70,7 @@ const nav = [
     <footer class="site">
       <div class="container foot">
         <p>© {site.year} {site.pi} · {site.fullName}</p>
-        <p>{site.affiliation}.</p>
+        <p>{affiliation}.</p>
         <p class="disclaimer">{site.disclaimer}</p>
         <p>
           <a href={site.personalSite}>Personal website</a>

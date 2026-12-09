@@ -46,7 +46,7 @@ import { url } from '../utils';
           <h2>Contact</h2>
           <p>
             {site.pi}<br />
-            {site.affiliation}<br />
+            {site.affiliationLines.map((line) => (<Fragment>{line}<br /></Fragment>))}
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
           <p>
