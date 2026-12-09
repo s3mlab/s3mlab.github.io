@@ -16,7 +16,13 @@ import { pi, students, collaborators } from '../data/people';
   <section class="block">
     <div class="container">
       <div class="person">
-        <div class="avatar" aria-hidden="true">{pi.initials}</div>
+        <img
+          class="avatar"
+          src={url('/images/dongwook-kim.jpg')}
+          alt={`Portrait of ${pi.name}`}
+          width="160"
+          height="160"
+        />
         <div>
           <h2>{pi.name}</h2>
           <p class="role">{pi.role} · {pi.title}</p>

@@ -406,6 +406,8 @@ nav a[aria-current='page'] {
   font-weight: 700;
   font-size: 3rem;
   border: 4px solid var(--amber);
+  object-fit: cover;
+  object-position: center 30%;
 }
 
 .role {
